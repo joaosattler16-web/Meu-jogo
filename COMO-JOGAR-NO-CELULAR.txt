@@ -1,0 +1,24 @@
+FÚRIA DA SUCATA — VERSÃO PARA CELULAR
+
+O jogo agora possui interface adaptada a telas pequenas e controles por toque.
+Para jogar no Android, o projeto precisa estar publicado em um endereço HTTPS.
+
+CONTROLES NA TELA
+- Direcional circular do lado esquerdo: movimenta o personagem.
+- ATACAR (segurar): mantém o ataque ativo.
+- DASH: usa a habilidade especial.
+- TÔNICO: recupera vida, quando houver poções no inventário.
+- PAUSAR: abre o menu de pausa.
+- Na área do esconderijo, o botão E / USAR interage com as estações.
+
+COMO INSTALAR NO ANDROID DEPOIS DE PUBLICAR
+1. Abra o endereço HTTPS do jogo no Google Chrome.
+2. Toque no menu de três pontos (⋮).
+3. Escolha "Instalar app" ou "Adicionar à tela inicial".
+4. Abra o ícone criado na tela inicial. O jogo pode iniciar em tela cheia e na horizontal.
+
+IMPORTANTE
+- Este pacote contém o projeto web instalável (PWA), não um APK nativo.
+- Não é possível abrir o ZIP diretamente como jogo no Chrome do Android.
+- Para jogar no celular fora do Grok, publique o projeto em hospedagem HTTPS, como Vercel.
+- O jogo salva o progresso no armazenamento local do navegador/dispositivo.

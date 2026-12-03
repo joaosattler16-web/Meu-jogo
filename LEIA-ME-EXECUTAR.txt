@@ -1,0 +1,24 @@
+FÚRIA DA SUCATA — COMO EXECUTAR
+
+NO PC (WINDOWS)
+1. Extraia todos os arquivos deste ZIP para uma pasta.
+2. Instale Node.js (versão LTS): https://nodejs.org/
+3. Clique duas vezes em INICIAR-JOGO.bat.
+4. Na primeira vez, aguarde a instalação das dependências (precisa de internet).
+5. Abra no navegador o endereço mostrado no terminal (normalmente http://localhost:8080).
+6. Deixe a janela preta aberta enquanto joga. Para parar, pressione Ctrl+C.
+
+NO CELULAR ANDROID
+Esta pasta contém o jogo preparado para tela sensível ao toque. Para jogar no Android,
+o site precisa estar publicado em um endereço HTTPS (por exemplo, na Vercel).
+Depois de publicar:
+1. Abra o endereço do jogo no Chrome do celular.
+2. Gire o celular para a horizontal para ter mais espaço.
+3. Use o direcional virtual à esquerda, ATACAR à direita e DASH para a habilidade.
+4. Para colocar como aplicativo: menu ⋮ do Chrome > Adicionar à tela inicial / Instalar app.
+
+O ZIP é o projeto-fonte; ele não vira um aplicativo Android instalável sozinho.
+A publicação em HTTPS é necessária para instalar a versão web como PWA.
+
+LINUX/macOS
+Execute ./INICIAR-JOGO.sh no terminal.
